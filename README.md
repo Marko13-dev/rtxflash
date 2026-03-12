@@ -37,3 +37,17 @@ cd rtxflash
 rustup target add x86_64-pc-windows-gnu
 cargo build --target x86_64-pc-windows-gnu
 ```
+
+## Building under macOS
+
+Install Rust
+
+```bash
+brew install rust
+```
+
+Build
+```bash
+cargo build
+```
+
